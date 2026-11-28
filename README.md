@@ -41,7 +41,7 @@ How much of Na'vi does that cover? About 7.6% of the official vocabulary and hal
 
 ## Going further
 
-Tinan is for practice: the sheets explain each rule, but they are not a full course. For complete lessons and people to talk with, see [Kelutral](https://kelutral.org/), whose Discord runs Na'vi lessons every week, and [LearnNavi](https://learnnavi.org/), with its forum and resources.
+Tinan is for practice: the sheets explain each rule, but they are not a full course. For complete lessons and people to talk with, see [LearnNavi](https://learnnavi.org/), with its forum and resources.
 
 ## Every rule is sourced
 
@@ -51,13 +51,13 @@ Na'vi has a careful community and an official source, so Tinan does not make any
 - the [Concise Na'vi Dictionary](https://files.learnnavi.org/dicts/NaviPlainDictionary.pdf) from LearnNavi;
 - [Na'viteri](https://naviteri.org/), Paul Frommer's blog.
 
-Also used: [Kelutral](https://kelutral.org/), *[Na'vi in a Nutshell](https://files.learnnavi.org/docs/Navi_in_a_Nutshell.pdf)*, Wikipedia and Wikibooks. Derived forms were checked with the [Reykunyu](https://reykunyu.lu/) conjugator.
+Also used: *[Na'vi in a Nutshell](https://files.learnnavi.org/docs/Navi_in_a_Nutshell.pdf)*, Wikipedia and Wikibooks. Derived forms were checked with the [Reykunyu](https://reykunyu.lu/) conjugator.
 
 The content was prepared with the help of Claude (Anthropic's AI), which was never used as a source.
 
 ## Thanks
 
-Thanks to Talisì, from the Kelutral community, for a detailed review of all fourteen lessons. Many of the corrections in the app come from that review.
+Thanks to Talisì for a detailed review of all fourteen lessons. Many of the corrections in the app come from that review.
 
 ## Found a mistake?
 
@@ -90,7 +90,7 @@ These licences do not cover:
 
 ## Not official
 
-Tinan is a personal, non-commercial fan project. It is not affiliated with or endorsed by Disney, 20th Century Studios, Lightstorm Entertainment, Paul Frommer, LearnNavi or Kelutral. *Avatar* and related names belong to their owners.
+Tinan is a personal, non-commercial fan project. It is not affiliated with or endorsed by Disney, 20th Century Studios, Lightstorm Entertainment, Paul Frommer or LearnNavi. *Avatar* and related names belong to their owners.
 
 ## For maintenance
 

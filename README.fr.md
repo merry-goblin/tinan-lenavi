@@ -28,11 +28,11 @@ Quelle part du Na'vi officiel Tinan couvre-t-il ? Environ 7,6 % du vocabulaire e
 
 ## Pour aller plus loin
 
-Tinan sert à s'entraîner : les fiches expliquent chaque règle, mais ne forment pas un cours complet. Pour des leçons complètes et des gens avec qui parler, voir [Kelutral](https://kelutral.org/), dont le Discord propose des leçons de Na'vi chaque semaine, et [LearnNavi](https://learnnavi.org/), avec son forum et ses ressources.
+Tinan sert à s'entraîner : les fiches expliquent chaque règle, mais ne forment pas un cours complet. Pour des leçons complètes et des gens avec qui parler, voir [LearnNavi](https://learnnavi.org/), avec son forum et ses ressources.
 
 ## Remerciements
 
-Merci à Talisì, de la communauté Kelutral, pour sa relecture détaillée des quatorze leçons. Beaucoup de corrections de l'app viennent de ses retours.
+Merci à Talisì pour sa relecture détaillée des quatorze leçons. Beaucoup de corrections de l'app viennent de ses retours.
 
 ## Signaler une erreur
 
@@ -50,11 +50,11 @@ Chaque règle de l'app donne ses sources, chacune avec un lien. Les références
 - le [Concise Na'vi Dictionary](https://files.learnnavi.org/dicts/NaviPlainDictionary.pdf) de LearnNavi ;
 - [Na'viteri](https://naviteri.org/), le blog de Paul Frommer.
 
-En appui : [Kelutral](https://kelutral.org/), *[Na'vi in a Nutshell](https://files.learnnavi.org/docs/Navi_in_a_Nutshell.pdf)*, Wikipédia et Wikibooks. Les formes dérivées ont été contrôlées avec le conjugateur de [Reykunyu](https://reykunyu.lu/).
+En appui : *[Na'vi in a Nutshell](https://files.learnnavi.org/docs/Navi_in_a_Nutshell.pdf)*, Wikipédia et Wikibooks. Les formes dérivées ont été contrôlées avec le conjugateur de [Reykunyu](https://reykunyu.lu/).
 
 Le contenu a été préparé avec l'aide de Claude, qui n'a jamais servi de source.
 
-Projet personnel et non commercial, sans lien avec Disney, 20th Century Studios, Lightstorm Entertainment, Paul Frommer, LearnNavi ou Kelutral, ni approuvé par eux. *Avatar* et les noms associés appartiennent à leurs ayants droit.
+Projet personnel et non commercial, sans lien avec Disney, 20th Century Studios, Lightstorm Entertainment, Paul Frommer ou LearnNavi, ni approuvé par eux. *Avatar* et les noms associés appartiennent à leurs ayants droit.
 
 ## Licences
 
