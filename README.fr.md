@@ -13,18 +13,19 @@ Une app web pour s'entraîner au **Na'vi**, la langue créée par Paul Frommer p
 
 <sub>Captures de l'interface en anglais.</sub>
 
-Elle suit un parcours de 14 leçons, des sons de la langue jusqu'à la conversation. Les leçons les plus longues sont découpées en parties de 13 mots au plus.
+Elle suit un parcours de 17 chapitres en 69 leçons courtes de 8 mots au plus, des sons de la langue jusqu'à la conversation. Elle compte 91 règles de grammaire, 267 mots et 915 exercices.
 
-- **Apprendre** : avant de s'entraîner, une leçon ou une partie se découvre par paquets de quatre mots (découvrir, reconnaître, retrouver, écrire), puis chaque règle avec ses exemples et un exercice. Les mots rejoignent ensuite les révisions ;
+- **Apprendre** : avant de s'entraîner, une leçon se découvre par paquets de quatre mots (découvrir, reconnaître, retrouver, écrire), puis chaque règle avec ses exemples et un exercice. Les mots rejoignent ensuite les révisions ;
 - **Séance du jour** : cartes de vocabulaire, QCM, saisie et étiquettes à placer, avec révision espacée ;
-- **Entraînement libre** par leçon ou partie de leçon, type d'exercice ou notion ;
+- **Révision libre**, à tout moment, de ce que tu n'as pas revu depuis le plus longtemps ;
+- **Entraînement libre** par chapitre ou leçon, type d'exercice ou notion ;
 - **Carnet d'erreurs** : chaque erreur est classée et revient jusqu'à être maîtrisée ;
-- **Bilans** de leçon ou de partie, **fiches** de grammaire et de vocabulaire, **lexique** ;
+- **Bilans** de leçon (un chapitre est validé quand toutes ses leçons le sont), **fiches** de grammaire et de vocabulaire, **lexique** ;
 - **Export** des fiches et de la progression en Markdown.
 
 Après une erreur, « Voir la règle » affiche la règle concernée, avec sa source. Un lien « Écouter » ouvre la page du mot dans le dictionnaire [Reykunyu](https://reykunyu.lu/), qui a des enregistrements pour une partie des mots, avec les voix de Plumps et de tsyili.
 
-Quelle part du Na'vi officiel Tinan couvre-t-il ? Environ 7,6 % du vocabulaire et la moitié de la grammaire : voir [COUVERTURE.md](COUVERTURE.md).
+Quelle part du Na'vi officiel Tinan couvre-t-il ? Environ 7,9 % du vocabulaire et un peu plus de la moitié de la grammaire (56 %), d'après la mesure du 30/11/2026 : voir [COUVERTURE.md](COUVERTURE.md).
 
 ## Pour aller plus loin
 
@@ -32,7 +33,7 @@ Tinan sert à s'entraîner : les fiches expliquent chaque règle, mais ne formen
 
 ## Remerciements
 
-Merci à Talisì pour sa relecture détaillée des quatorze leçons. Beaucoup de corrections de l'app viennent de ses retours.
+Merci à Talisì pour sa relecture détaillée des quatorze leçons d'origine. Beaucoup de corrections de l'app viennent de ses retours.
 
 ## Signaler une erreur
 

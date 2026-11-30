@@ -13,31 +13,33 @@
 
 ## What it does
 
-Tinan follows a 14-lesson course, from the sounds of the language to holding a conversation. The longer lessons are split into short parts of 13 words at most. It has 59 grammar rules, 247 words and 608 exercises.
+Tinan follows a course of 17 chapters in 69 short lessons of 8 words at most, from the sounds of the language to holding a conversation. It has 91 grammar rules, 267 words and 915 exercises.
 
-- **Learn.** Before practising, go through a lesson or a part in sets of four words: discover each word, recognise it, pick it out, then type it. Then each rule, with its examples and one exercise. The words then join your daily reviews.
-- **Daily session.** Flashcards, multiple choice, typed answers, forms to build and labels to place, with spaced review so words come back just before you forget them.
-- **It tracks your mistakes.** A wrong answer is never just "wrong". Tinan tells you what was expected and why, then files the mistake under one of 69 error patterns: lenition forgotten, infix in the wrong place, missing case ending… The pattern stays in your **error log** until you get it right three times in a row.
-- **Free practice.** Pick lessons or parts of lessons, an exercise type or a grammar topic (cases, infixes, lenition, numbers in base 8…).
+- **Learn.** Before practising, go through a lesson in sets of four words: discover each word, recognise it, pick it out, then type it. Then each rule, with its examples and one exercise. The words then join your daily reviews.
+- **Daily session.** Flashcards, multiple choice, typed answers, forms to build and labels to place, with spaced review so words come back just before you forget them. **Free review**, at any time, brings back what you have not seen for the longest.
+- **It tracks your mistakes.** A wrong answer is never just "wrong". Tinan tells you what was expected and why, then files the mistake under one of 70 error patterns: lenition forgotten, infix in the wrong place, missing case ending… The pattern stays in your **error log** until you get it right three times in a row.
+- **Free practice.** Pick chapters or lessons, an exercise type or a grammar topic (cases, infixes, lenition, numbers in base 8…).
 - **Sheets and lexicon.** Every rule and word you have studied, with tables and examples.
-- **Lesson tests** to mark a lesson, or each of its parts, as passed, and **export** of your sheets and progress as Markdown.
+- **Lesson tests** to mark each lesson as passed (a chapter is passed once all its lessons are), and **export** of your sheets and progress as Markdown.
 - **Listen.** A link opens the word in the [Reykunyu](https://reykunyu.lu/) dictionary, which has recordings for many words, voiced by Plumps and tsyili.
 
 ## The course
 
-| | Lesson | | Lesson |
+| | Chapter | | Chapter |
 | --- | --- | --- | --- |
-| 1 | The basics | 8 | Lenition |
-| 2 | Verbs and infixes | 9 | The subjunctive and subordinate clauses |
-| 3 | Pronouns | 10 | Numbers in base 8 |
-| 4 | Transitive and intransitive | 11 | Adverbs and negation |
-| 5 | Adjectives | 12 | Participles |
-| 6 | Adpositions | 13 | Formal and colloquial registers |
-| 7 | Questions | 14 | Conversation |
+| 1 | Sounds and greetings | 10 | Conversation |
+| 2 | Introducing yourself | 11 | Want, can, must |
+| 3 | Nouns: number and lenition | 12 | Complex sentences |
+| 4 | Verbs: tense and aspect | 13 | Numbers in base 8 |
+| 5 | Who does what: cases | 14 | Adverbs and negation |
+| 6 | Describing: adjectives | 15 | Participles and the gerund |
+| 7 | Where: adpositions | 16 | Honorific and colloquial registers |
+| 8 | Asking questions | 17 | Talking about Na'vi, dialogues |
+| 9 | Answering: fì-, tsa-, fra-, kaw- | | |
 
 The whole course, interface and lessons, is available in English and French.
 
-How much of Na'vi does that cover? About 7.6% of the official vocabulary and half of the grammar in the reference grammar. That is enough to build real sentences, but it is a starting point. See [COUVERTURE.md](COUVERTURE.md) (in French) for the details.
+How much of Na'vi does that cover? About 8% of the official vocabulary (7.9%) and a little over half of the grammar in the reference grammar (56%), as measured on 30 November 2026. That is enough to build real sentences, but it is a starting point. See [COUVERTURE.md](COUVERTURE.md) (in French) for the details.
 
 ## Going further
 
@@ -57,7 +59,7 @@ The content was prepared with the help of Claude (Anthropic's AI), which was nev
 
 ## Thanks
 
-Thanks to Talisì for a detailed review of all fourteen lessons. Many of the corrections in the app come from that review.
+Thanks to Talisì for a detailed review of all fourteen original lessons. Many of the corrections in the app come from that review.
 
 ## Found a mistake?
 
