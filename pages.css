@@ -1,0 +1,43 @@
+/* Pages statiques de Tinan leNa'vi (D-080) : outils/pages_statiques.py, ne pas modifier à la main. */
+@font-face { font-family: 'Inter'; font-weight: 400; font-display: swap; src: url('fonts/inter-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Inter'; font-weight: 600; font-display: swap; src: url('fonts/inter-latin-600-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Space Grotesk'; font-weight: 600; font-display: swap; src: url('fonts/space-grotesk-latin-600-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Literata'; font-weight: 500; font-display: swap; src: url('fonts/literata-latin-500-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Literata'; font-weight: 600; font-display: swap; src: url('fonts/literata-latin-600-normal.woff2') format('woff2'); }
+:root { --bg: #F4F6F5; --surface: #FFFFFF; --ink: #15211F; --muted: #4B5A57; --line: #D9E0DE; --accent: #0E6E7E; --accent-ink: #0A4F5A; color-scheme: light dark; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0E1514; --surface: #162120; --ink: #E4ECEA; --muted: #9FB1AD; --line: #2A3835; --accent: #5FC4CF; --accent-ink: #A8E3EA; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif; }
+.haut, .ariane, main, footer { max-width: 760px; margin: 0 auto; padding: 0 18px; }
+.haut { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: baseline; justify-content: space-between; padding-top: 18px; }
+.haut nav { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.marque { font-family: 'Literata', Georgia, serif; font-weight: 600; font-size: 18px; color: var(--accent); text-decoration: none; }
+.ariane { font-size: 14px; color: var(--muted); margin-top: 14px; }
+a { color: var(--accent); }
+h1, h2 { font-family: 'Space Grotesk', 'Inter', sans-serif; font-weight: 600; line-height: 1.2; }
+h1 { font-size: 30px; margin: 22px 0 10px; }
+h2 { font-size: 22px; margin: 34px 0 8px; padding-top: 14px; border-top: 1px solid var(--line); }
+h3 { font-size: 17px; margin: 22px 0 6px; }
+p { margin: 8px 0; }
+.intro { color: var(--muted); }
+.nv { font-family: 'Literata', Georgia, serif; font-weight: 600; }
+.acc { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; text-decoration-color: var(--accent); }
+.table { overflow-x: auto; margin: 10px 0; }
+table { border-collapse: collapse; width: 100%; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
+th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: 14px; color: var(--muted); font-weight: 600; }
+.exemples { list-style: none; padding: 0; margin: 10px 0; }
+.exemples li { padding: 6px 0; border-bottom: 1px solid var(--line); }
+.exemples .trad { display: block; color: var(--muted); font-size: 15px; }
+.sources, .petit { font-size: 14px; color: var(--muted); }
+.ecouter { font-size: 13px; margin-left: 6px; }
+.cta { display: inline-block; background: var(--accent); color: var(--surface); padding: 10px 18px; border-radius: 999px; font-weight: 600; text-decoration: none; margin: 6px 12px 6px 0; }
+.sommaire-ch ol, .chapitres { padding-left: 22px; }
+.chapitres li { margin: 8px 0; }
+.chapitres .petit { display: block; }
+.exo { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; margin: 12px 0; }
+.consigne { font-weight: 600; }
+details { margin-top: 8px; }
+summary { cursor: pointer; color: var(--accent); }
+.suite { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; margin: 30px 0; }
+footer { margin-top: 40px; padding-top: 16px; padding-bottom: 40px; border-top: 1px solid var(--line); font-size: 15px; }

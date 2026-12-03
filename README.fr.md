@@ -20,12 +20,14 @@ Elle suit un parcours de 17 chapitres en 69 leçons courtes de 8 mots au plus, d
 - **Révision libre**, à tout moment, de ce que tu n'as pas revu depuis le plus longtemps ;
 - **Entraînement libre** par chapitre ou leçon, type d'exercice ou notion ;
 - **Carnet d'erreurs** : chaque erreur est classée et revient jusqu'à être maîtrisée ;
-- **Bilans** de leçon (un chapitre est validé quand toutes ses leçons le sont), **fiches** de grammaire et de vocabulaire, **lexique** ;
+- **Bilans** de chapitre, à passer quand tu veux, sur tout le contenu du chapitre (surtout à écrire), **fiches** de grammaire et de vocabulaire, **lexique** ;
 - **Export** des fiches et de la progression en Markdown.
 
 Après une erreur, « Voir la règle » affiche la règle concernée, avec sa source. Un lien « Écouter » ouvre la page du mot dans le dictionnaire [Reykunyu](https://reykunyu.lu/), qui a des enregistrements pour une partie des mots, avec les voix de Plumps et de tsyili.
 
 Quelle part du Na'vi officiel Tinan couvre-t-il ? Environ 7,9 % du vocabulaire et un peu plus de la moitié de la grammaire (56 %), d'après la mesure du 30/11/2026 : voir [COUVERTURE.md](COUVERTURE.md).
+
+Chaque chapitre a aussi sa page, lisible sans l'app, avec ses règles, ses exemples, ses mots et quelques exercices : [le cours](https://merry-goblin.github.io/tinan-lenavi/fr/) ([in English](https://merry-goblin.github.io/tinan-lenavi/en/)) et [le lexique](https://merry-goblin.github.io/tinan-lenavi/fr/lexique/).
 
 ## Pour aller plus loin
 
@@ -41,7 +43,9 @@ Le bouton « Signaler » d'un exercice ou d'une fiche ouvre un [ticket](https://
 
 ## Ta progression
 
-Rien n'est envoyé nulle part, et la page ne charge rien depuis un autre site : les polices sont livrées avec elle. La progression est enregistrée dans le navigateur, sur l'appareil utilisé. Elle n'est donc pas partagée entre deux appareils, et elle disparaît si tu effaces les données du site. On peut aussi l'effacer depuis les Réglages.
+La progression est enregistrée dans le navigateur, sur l'appareil utilisé, et n'est envoyée nulle part. Elle n'est donc pas partagée entre deux appareils, et elle disparaît si tu effaces les données du site. On peut aussi l'effacer depuis les Réglages.
+
+Les polices sont livrées avec la page. Le seul appel à un autre site est celui d'[Umami](https://umami.is/), qui compte les visites. Umami a été choisi pour son respect de la vie privée : pas de cookie, aucune donnée personnelle collectée, aucun suivi d'un site à l'autre, et des données anonymisées.
 
 ## Sources
 
@@ -80,4 +84,4 @@ Ce que ces licences ne couvrent pas :
 
 ## Pour la maintenance
 
-`index.html` est généré, il ne se modifie pas à la main. C'est l'app Tinan, précédée de son contenu (le bloc `window.__CONTENU`), avec les balises de partage ajoutées à la génération. L'image d'aperçu des liens (`og-image.png`) et les captures de `docs/screenshots` se refont avec un script à part. Le même code tourne dans Claude, où il utilise la base de l'artefact, et seul, où il utilise le contenu intégré et garde la progression dans le `localStorage` du navigateur, sous des clés `tinan/<chemin>`.
+`index.html` est généré, il ne se modifie pas à la main. C'est l'app Tinan, précédée de son contenu (le bloc `window.__CONTENU`), avec les balises de partage ajoutées à la génération. L'image d'aperçu des liens (`og-image.png`) et les captures de `docs/screenshots` se refont avec un script à part. Les pages du cours (`fr/`, `en/`, `pages.css`) et `sitemap.xml` sont générées avec `index.html`. Le même code tourne dans Claude, où il utilise la base de l'artefact, et seul, où il utilise le contenu intégré et garde la progression dans le `localStorage` du navigateur, sous des clés `tinan/<chemin>`.
