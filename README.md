@@ -13,7 +13,7 @@
 
 ## What it does
 
-Tinan follows a course of 17 chapters in 69 short lessons of 8 words at most, from the sounds of the language to holding a conversation. It has 91 grammar rules, 267 words and 915 exercises.
+Tinan follows a course of 17 chapters in 72 short lessons of 8 words at most, from the sounds of the language to holding a conversation. It has 94 grammar rules, 272 words and 944 exercises.
 
 - **Learn.** Before practising, go through a lesson in sets of four words: discover each word, recognise it, pick it out, then type it. Then each rule, with its examples and one exercise. The words then join your daily reviews.
 - **Daily session.** Flashcards, multiple choice, typed answers, forms to build and labels to place, with spaced review so words come back just before you forget them. **Free review**, at any time, brings back what you have not seen for the longest.

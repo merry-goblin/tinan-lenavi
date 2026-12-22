@@ -13,7 +13,7 @@ Une app web pour s'entraîner au **Na'vi**, la langue créée par Paul Frommer p
 
 <sub>Captures de l'interface en anglais.</sub>
 
-Elle suit un parcours de 17 chapitres en 69 leçons courtes de 8 mots au plus, des sons de la langue jusqu'à la conversation. Elle compte 91 règles de grammaire, 267 mots et 915 exercices.
+Elle suit un parcours de 17 chapitres en 72 leçons courtes de 8 mots au plus, des sons de la langue jusqu'à la conversation. Elle compte 94 règles de grammaire, 272 mots et 944 exercices.
 
 - **Apprendre** : avant de s'entraîner, une leçon se découvre par paquets de quatre mots (découvrir, reconnaître, retrouver, écrire), puis chaque règle avec ses exemples et un exercice. Les mots rejoignent ensuite les révisions ;
 - **Séance du jour** : cartes de vocabulaire, QCM, saisie et étiquettes à placer, avec révision espacée ;
