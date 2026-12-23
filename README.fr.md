@@ -18,6 +18,7 @@ Elle suit un parcours de 17 chapitres en 72 leçons courtes de 8 mots au plus, d
 - **Apprendre** : avant de s'entraîner, une leçon se découvre par paquets de quatre mots (découvrir, reconnaître, retrouver, écrire), puis chaque règle avec ses exemples et un exercice. Les mots rejoignent ensuite les révisions ;
 - **Séance du jour** : cartes de vocabulaire, QCM, saisie et étiquettes à placer, avec révision espacée ;
 - **Révision libre**, à tout moment, de ce que tu n'as pas revu depuis le plus longtemps ;
+- **Révision du vocabulaire** : écrire les mots appris, 12 mots en quelques minutes, tous les mots en une ou plusieurs fois, ou un défi qui s'arrête à la première erreur, avec ton record ;
 - **Entraînement libre** par chapitre ou leçon, type d'exercice ou notion ;
 - **Carnet d'erreurs** : chaque erreur est classée et revient jusqu'à être maîtrisée ;
 - **Bilans** de chapitre, à passer quand tu veux, sur tout le contenu du chapitre (surtout à écrire), **fiches** de grammaire et de vocabulaire, **lexique** ;

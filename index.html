@@ -486,6 +486,7 @@ select { height: 44px; border-radius: 12px; border: 1.5px solid var(--line-stron
     flag: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4"/><path d="M5 4h12l-2.5 4.5L17 13H5"/></svg>',
     medal: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg>',
     spark: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg>',
+    cartes: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="13" height="12" rx="2"/><path d="M8 8V6a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-1"/></svg>',
     refaire: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>',
     speaker: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6"/><path d="M18 6.5a7.5 7.5 0 0 1 0 11"/></svg>'
   };
@@ -496,7 +497,7 @@ select { height: 44px; border-radius: 12px; border: 1.5px solid var(--line-stron
   // Depuis D-079, la page de l'artefact porte aussi son contenu : la base n'y garde que la progression (baseMixte).
   const ENV = (typeof window.claude !== 'undefined' && window.claude && typeof window.claude.use === 'function') ? 'claude'
     : (window.__CONTENU ? 'autonome' : 'aucun');
-  const VERSION = '3.7 (04/12/2026)';
+  const VERSION = '3.8 (23/12/2026)';
   const DEPOT = 'https://github.com/merry-goblin/tinan-lenavi';
   const PAGE_PUBLIQUE = 'https://merry-goblin.github.io/tinan-lenavi/';
   // Couverture du Na'vi officiel (D-024, D-027) : chiffres produits par Sources/outils/couverture, à mettre à jour avec le contenu.
@@ -532,6 +533,22 @@ select { height: 44px; border-radius: 12px; border: 1.5px solid var(--line-stron
   // cette langue (champ langues contenant « en ») sont proposées : rien d'une leçon en cours n'apparaît.
   let LANG = 'fr';
   const EN = {
+    // D-082 : révision du vocabulaire
+    'Réviser le vocabulaire': 'Review vocabulary', 'mot appris': 'word learned', 'mots appris': 'words learned', '{n} à revoir': '{n} due',
+    '{n} révisions sur {t}': '{n} reviews of {t}', ', dont {n} à revoir.': ', {n} due for review.', ', aucun à revoir aujourd\'hui.': ', none due today.',
+    'Un mot réussi compte pour tes révisions ; un mot raté revient demain.': 'A right answer counts towards your reviews; a missed word comes back tomorrow.',
+    'Aucun mot appris pour l\'instant. Les mots arrivent ici après « Apprendre ».': 'No words learned yet. Words show up here after “Learn”.',
+    'Casual': 'Casual', 'Défi': 'Challenge', 'Total': 'All words', 'Casual · Vocabulaire': 'Casual · Vocabulary', 'Défi · Vocabulaire': 'Challenge · Vocabulary', 'Total · Vocabulaire': 'All words · Vocabulary',
+    'mot au hasard, d\'abord ceux à revoir.': 'random word, due words first.', 'mots au hasard, d\'abord ceux à revoir.': 'random words, due words first.',
+    'Tous les mots au hasard, chacun une seule fois. La première erreur arrête la partie.': 'All your words in random order, each one only once. The first mistake ends the run.',
+    'Tous les mots, en une ou plusieurs fois.': 'All your words, in one go or several.', 'pas encore de record': 'no record yet', 'record : {n}': 'record: {n}', 'Record : {n}': 'Record: {n}', 'Pas encore de record': 'No record yet',
+    'encore {m} min environ': 'about {m} min left', '{i} mots sur {n}': '{i} of {n} words', '{i} mot sur {n}': '{i} of {n} words',
+    'Reprendre': 'Resume', 'Relever le défi': 'Take the challenge', 'Recommencer du début': 'Start over from the beginning', 'Recommencer': 'Try again',
+    'mot à la suite': 'word in a row', 'mots à la suite': 'words in a row', 'mot juste à la suite.': 'right answer in a row.', 'mots justes à la suite.': 'right answers in a row.',
+    'Défi terminé': 'Challenge over', 'Nouveau record': 'New record', 'Ton record était de {n}.': 'Your record was {n}.', 'Ton record reste de {n}.': 'Your record is still {n}.',
+    'Le mot qui t\'a arrêté': 'The word that stopped you', 'Tu as écrit {w}.': 'You wrote {w}.', 'Il revient demain dans tes révisions.': 'It comes back tomorrow in your reviews.',
+    'Tous les mots, sans une erreur': 'Every word, without a mistake', 'Tu as écrit tous les mots que tu as appris.': 'You wrote every word you have learned.',
+    'Total mis en pause. Tu le reprendras depuis cette page.': 'Paused. You can resume it from this page.',
     // généraux
     'Écouter': 'Listen',
     'Réviser librement': 'Free review', 'Révision libre': 'Free review', 'mot ou règle appris': 'word or rule learned', 'mots et règles appris': 'words and rules learned',
@@ -750,6 +767,7 @@ select { height: 44px; border-radius: 12px; border: 1.5px solid var(--line-stron
     status: 'loading',
     lecons: {}, notions: {}, motifs: {}, elements: {}, exercices: {}, revisions: {}, erreurs: {}, seances: [],
     params: { questions: 18, seuil: 80 },
+    voc: {}, // D-082 : record du défi et identifiant du Total en cours (parametres/vocabulaire)
     view: 'accueil', run: null, daily: null,
     libre: null, fiche: { lecon: null, type: 'tout', partie: null }, carnetTab: 'active', lexQ: ''
   };
@@ -806,7 +824,8 @@ select { height: 44px; border-radius: 12px; border: 1.5px solid var(--line-stron
       return [...ids];
     }
     function elaguerSeances() {
-      const toutes = idsDe('seances').map((id) => ({ id, debut: (store.get('seances/' + id) || {}).debut || '' }));
+      const enCours = (store.get('parametres/vocabulaire') || {}).total; // D-082 : le Total en cours reste
+      const toutes = idsDe('seances').filter((id) => id !== enCours).map((id) => ({ id, debut: (store.get('seances/' + id) || {}).debut || '' }));
       if (toutes.length <= MAX_SEANCES) return;
       toutes.sort((a, b) => (a.debut < b.debut ? 1 : a.debut > b.debut ? -1 : 0));
       toutes.slice(MAX_SEANCES).forEach((s) => store.del('seances/' + s.id));
@@ -946,10 +965,11 @@ select { height: 44px; border-radius: 12px; border: 1.5px solid var(--line-stron
       // Les données lues sont figées par la base : on en fait des copies modifiables.
       const plain = (v) => JSON.parse(JSON.stringify(v || {}));
       const col = async (name) => { const snap = await S.db.collection(name).get(); const o = {}; snap.docs.forEach((d) => { o[d.id] = plain(d.data()); }); return o; };
-      const [lecons, notions, motifs, elements, exercices, revisions, erreurs, params, seances] = await Promise.all([
+      const [lecons, notions, motifs, elements, exercices, revisions, erreurs, params, seances, voc] = await Promise.all([
         col('lecons'), col('notions'), col('motifs'), col('elements'), col('exercices'), col('revisions'), col('erreurs'),
         S.db.doc('parametres/general').get(),
-        S.db.collection('seances').orderBy('debut', 'desc').limit(60).get()
+        S.db.collection('seances').orderBy('debut', 'desc').limit(60).get(),
+        S.db.doc('parametres/vocabulaire').get().catch(() => null)
       ]);
       clearTimeout(timer);
       Object.assign(S, { lecons, notions, motifs, elements, exercices, revisions, erreurs });
@@ -958,6 +978,12 @@ select { height: 44px; border-radius: 12px; border: 1.5px solid var(--line-stron
       S.seances = seances.docs.map((d) => Object.assign({ id: d.id }, plain(d.data())));
       S.seancesPlafond = seances.docs.length >= 60; // seules les 60 dernières séances sont chargées
       S.seances.forEach((s) => { if (!Array.isArray(s.reponses)) s.reponses = []; if (typeof s.bons !== 'number') s.bons = 0; });
+      // D-082 : le Total en cours se reprend même s'il est plus ancien que les 60 séances chargées.
+      S.voc = voc && voc.exists ? plain(voc.data()) : {};
+      if (S.voc.total && !S.seances.some((s) => s.id === S.voc.total)) {
+        const d = await S.db.doc('seances/' + S.voc.total).get().catch(() => null);
+        if (d && d.exists) S.seances.push(Object.assign({ id: d.id, reponses: [], bons: 0 }, plain(d.data())));
+      }
       choisirLangue();
       indexContent();
       reporterBilans();
@@ -1131,7 +1157,8 @@ select { height: 44px; border-radius: 12px; border: 1.5px solid var(--line-stron
     const ahead = 0;
     const chosen = due.slice(0, dueTake);
     const items = shuffle(errItems.concat(chosen.map((id) => elementItem(id, 'jour'))));
-    return { items, nErr: errItems.length, nDue: dueTake + ahead, nNew, ahead, dues: dueTake };
+    const duesTotal = avail.filter((id) => S.revisions[id] && S.revisions[id].echeance <= td).length;
+    return { items, nErr: errItems.length, nDue: dueTake + ahead, nNew, ahead, dues: dueTake, duesTotal };
   }
 
   // Révision libre (retour du 29/11/2026) : ce que tu as appris, d'abord ce que tu n'as pas vu depuis le plus longtemps
@@ -1155,6 +1182,28 @@ select { height: 44px; border-radius: 12px; border: 1.5px solid var(--line-stron
     const quand = j == null ? '' : ' · ' + (j === 0 ? t('le plus ancien revu aujourd\'hui') : j === 1 ? t('le plus ancien revu hier') : t('le plus ancien revu il y a {j} jours', { j }));
     return '<button class="tile wide" data-a="start-revision" id="revision-libre"><span class="tile-ic">' + ICON.refaire + '</span><span><b>' + esc(t('Réviser librement')) + '</b><small>' +
       esc(plural(ids.length, 'mot ou règle appris', 'mots et règles appris') + quand) + '</small></span></button>';
+  }
+
+  // D-082 : réviser le vocabulaire. Les mots appris (passés par « Apprendre »), à écrire en Na'vi, dans trois modes : Casual
+  // (12 mots au hasard, d'abord ceux à revoir), Défi (tous, chacun une fois, arrêt à la première erreur), Total (tous, avec
+  // une avancée gardée à part des autres séances).
+  const N_CASUAL = 12;
+  const estVoc = (mode) => /^voc-/.test(mode || '');
+  const motsAppris = () => revisables().filter((id) => S.elements[id].type === 'mot');
+  const aRevoir = (id) => S.revisions[id].echeance <= today();
+  function buildVoc(mode) {
+    const mots = shuffle(motsAppris());
+    const pris = mode === 'voc-casual' ? shuffle(mots.filter(aRevoir).concat(mots.filter((id) => !aRevoir(id))).slice(0, N_CASUAL)) : mots;
+    return pris.map((id) => ({ k: 'vocab', id }));
+  }
+  const totalEnCours = () => S.seances.find((s) => s.mode === 'voc-total' && !s.fin && Array.isArray(s.items) && s.index < s.items.length);
+  const defiPerdu = (s) => s.mode === 'voc-defi' && s.reponses.some((r) => !r.ok);
+  function saveVoc(o) { S.voc = Object.assign({}, S.voc, o); return write('parametres/vocabulaire', S.voc); }
+  function ligneVocabulaire() {
+    const mots = motsAppris(); if (!mots.length) return '';
+    const n = mots.filter(aRevoir).length;
+    return '<button class="tile wide" data-a="go" data-v="vocabulaire" id="ligne-vocabulaire"><span class="tile-ic">' + ICON.cartes + '</span><span><b>' + esc(t('Réviser le vocabulaire')) + '</b><small>' +
+      esc(plural(mots.length, 'mot appris', 'mots appris') + (n ? ' · ' + t('{n} à revoir', { n }) : '')) + '</small></span></button>';
   }
 
   function buildLibre(f) {
@@ -1301,7 +1350,8 @@ select { height: 44px; border-radius: 12px; border: 1.5px solid var(--line-stron
 
   // ------------------------------------------------------------------ déroulement d'une séance
   function newId() { return 's' + Date.now().toString(36) + Math.random().toString(36).slice(2, 7); }
-  function unfinished() { return S.seances.find((s) => !s.fin && Array.isArray(s.items) && s.index < s.items.length); }
+  // Le Total (D-082) est à part : une autre séance ne l'abandonne pas, et il se reprend depuis sa page.
+  function unfinished() { return S.seances.find((s) => !s.fin && s.mode !== 'voc-total' && Array.isArray(s.items) && s.index < s.items.length); }
 
   function startRun(mode, items, meta) {
     if (!items.length) { toast(t('Aucun exercice ne correspond à ce choix.')); return; }
@@ -1311,6 +1361,12 @@ select { height: 44px; border-radius: 12px; border: 1.5px solid var(--line-stron
     S.seances.unshift(s);
     saveSeance(s);
     openRun(s);
+  }
+  function reprendre(u) {
+    // Question déjà répondue avant la pause : on passe directement à la suivante.
+    if (u.reponses.some((r) => r.i === u.index)) { u.index += 1; if (u.index < u.items.length) saveSeance(u); }
+    if (u.index >= u.items.length || defiPerdu(u)) { S.run = { s: u, ui: freshUi(null) }; finish(); return; }
+    openRun(u);
   }
   function openRun(s) { S.run = { s, ui: freshUi(s.items[s.index]) }; S.view = 'seance'; if (location.hash) history.replaceState(null, '', location.pathname + location.search); render(true); }
   function saveSeance(s) { const { id, ...body } = s; return write('seances/' + id, body); }
@@ -1424,7 +1480,7 @@ select { height: 44px; border-radius: 12px; border: 1.5px solid var(--line-stron
     const r = Object.assign({ ef: 2.5, reps: 0, intervalle: 0, vu: 0 }, S.revisions[elId] || {});
     r.vu += 1;
     if (!ok) { r.reps = 0; r.intervalle = 1; r.ef = Math.max(1.3, Math.round((r.ef - 0.2) * 100) / 100); r.echeance = addDays(td, 1); }
-    else if (r.reussiLe !== td && !(mode === 'reviser' && r.echeance && r.echeance > td)) {
+    else if (r.reussiLe !== td && !((mode === 'reviser' || estVoc(mode)) && r.echeance && r.echeance > td)) {
       r.reps += 1; r.intervalle = r.reps === 1 ? 1 : r.reps === 2 ? 6 : Math.max(1, Math.round((r.intervalle || 1) * r.ef));
       r.echeance = addDays(td, r.intervalle); r.reussiLe = td;
     }
@@ -1461,6 +1517,7 @@ select { height: 44px; border-radius: 12px; border: 1.5px solid var(--line-stron
     const r = S.run; const s = r.s; const item = currentItem();
     r.ui.verdict = res; r.ui.phase = 'feedback';
     if (res.ok) s.bons += 1;
+    if (s.mode === 'voc-defi' && s.bons > (S.voc.record || 0)) saveVoc({ record: s.bons, recordLe: new Date().toISOString() });
     s.reponses.push({ i: s.index, ok: res.ok, r: given == null ? null : String(given).slice(0, 200) });
     if (s.mode === 'apprendre') {
       // D-035 : les erreurs ne vont pas au carnet ; un mot raté revient quelques questions plus loin (2 fois au plus).
@@ -1491,7 +1548,7 @@ select { height: 44px; border-radius: 12px; border: 1.5px solid var(--line-stron
   function next() {
     const r = S.run; const s = r.s;
     s.index += 1;
-    if (s.index >= s.items.length) return finish();
+    if (s.index >= s.items.length || defiPerdu(s)) return finish();
     saveSeance(s);
     r.ui = freshUi(s.items[s.index]);
     render(true);
@@ -1500,6 +1557,8 @@ select { height: 44px; border-radius: 12px; border: 1.5px solid var(--line-stron
   function finish() {
     const s = S.run.s;
     s.fin = new Date().toISOString();
+    if (s.mode === 'voc-defi') s.items = s.items.slice(0, s.reponses.length); // les mots qui ne sont pas sortis
+    if (s.mode === 'voc-total' && S.voc.total === s.id) saveVoc({ total: null });
     if (s.mode === 'bilan' && s.lecon) {
       s.score = Math.round((s.bons / s.items.length) * 100);
       // D-076 : le bilan du chapitre valide le chapitre à partir du seuil. Les anciens bilans de leçon ne valident plus rien.
@@ -1721,6 +1780,7 @@ select { height: 44px; border-radius: 12px; border: 1.5px solid var(--line-stron
     if (s.mode === 'reviser') return t('Révision libre');
     if (s.mode === 'bilan') return s.partie ? t('Bilan · leçon {n}', { n: partNum(s.lecon, s.partie) }) : s.revision ? t('Bilan · chapitre {n} (révision)', { n: lessonNum(s.lecon) }) : t('Bilan · chapitre {n}', { n: lessonNum(s.lecon) });
     if (s.mode === 'carnet') return t('Carnet d\'erreurs');
+    if (estVoc(s.mode)) return t({ 'voc-casual': 'Casual · Vocabulaire', 'voc-defi': 'Défi · Vocabulaire', 'voc-total': 'Total · Vocabulaire' }[s.mode] || 'Vocabulaire');
     if (s.mode === 'apprendre') return t('Apprendre · {u}', { u: unitLabel(s.lecon, s.partie) });
     return t('Entraînement libre');
   }
@@ -1758,7 +1818,7 @@ select { height: 44px; border-radius: 12px; border: 1.5px solid var(--line-stron
     else if (S.status === 'error') html = '<div class="empty"><span class="nv">Tinan</span><p>' + t('Impossible de charger tes données.') + '</p><button class="btn-ghost" data-a="reload">' + t('Réessayer') + '</button></div>';
     else if (S.status === 'empty') html = '<div class="empty"><span class="nv">Tinan</span><h2>' + t('Le contenu des leçons n\'est pas encore chargé') + '</h2><p class="muted">' + t('Les fiches et les exercices arrivent après chaque leçon du cours, dans le projet Claude « Apprentissage du Na\'vi ».') + '</p></div>';
     else {
-      const v = { accueil: vAccueil, seance: vSeance, resultats: vResultats, libre: vLibre, bilan: vBilan, fiches: vFiches, carnet: vCarnet, lexique: vLexique, reglages: vReglages }[S.view] || vAccueil;
+      const v = { accueil: vAccueil, seance: vSeance, resultats: vResultats, libre: vLibre, bilan: vBilan, fiches: vFiches, carnet: vCarnet, lexique: vLexique, reglages: vReglages, vocabulaire: vVocabulaire }[S.view] || vAccueil;
       html = v();
     }
     $app.innerHTML = html;
@@ -1822,7 +1882,7 @@ select { height: 44px; border-radius: 12px; border: 1.5px solid var(--line-stron
     const rev = (d.dues + d.nErr) > 0 && d.items.length > 0;
     if (rev) {
       const chips = [];
-      if (d.nDue) chips.push(plural(d.nDue, 'révision', 'révisions'));
+      if (d.nDue) chips.push(d.duesTotal > d.nDue ? t('{n} révisions sur {t}', { n: d.nDue, t: d.duesTotal }) : plural(d.nDue, 'révision', 'révisions'));
       if (d.nErr) chips.push(plural(d.nErr, 'erreur à retravailler', 'erreurs à retravailler'));
       h += '<div class="rev-block"><span class="hero-title">' + t('Révisions du jour') + '</span>' +
         '<span class="hero-sub">' + plural(d.items.length, 'question', 'questions') + ' · ' + t('environ {n} minutes', { n: Math.max(2, Math.round(d.items.length * 25 / 60)) }) + '</span>' +
@@ -1894,7 +1954,7 @@ select { height: 44px; border-radius: 12px; border: 1.5px solid var(--line-stron
     const nLeg = (LANG === 'en' ? nFaites !== 1 : nFaites > 1) ? '{d} leçons faites sur {n}' : '{d} leçon faite sur {n}';
     const cLeg = (LANG === 'en' ? nChapV !== 1 : nChapV > 1) ? '{c} chapitres validés sur {m}' : '{c} chapitre validé sur {m}';
     return '<header class="spread" style="align-items:flex-end"><div class="stack" style="gap:2px"><span class="brand" lang="art-x-navi">Tinan</span><h1><span lang="art-x-navi">Kaltxì</span>' + t(' !') + '</h1></div>' +
-      '<span class="muted small" style="text-align:right">' + (weekPlus ? t('{n}+ séances', { n: week }) : plural(week, 'séance', 'séances')) + '<br>' + t('cette semaine') + '</span></header>' + carteParcours() +
+      '<span class="muted small" style="text-align:right">' + (weekPlus ? t('{n}+ séances', { n: week }) : plural(week, 'séance', 'séances')) + '<br>' + t('cette semaine') + '</span></header>' + carteParcours() + ligneVocabulaire() +
       '<section class="stack" aria-labelledby="h-prog"><div class="spread"><h2 id="h-prog">' + t('Progression du cours') + '</h2><span class="muted small" style="text-align:right">' + t(nLeg, { d: nFaites, n: unitesP.length }) + '<br>' + t(cLeg, { c: nChapV, m: done.length }) + '</span></div>' +
       '<div class="lessons">' + pills + '</div>' +
       '<div class="legend"><span><i class="sw" style="background:var(--accent)"></i>' + t('Validé') + '</span><span><i class="sw" style="border:1.5px solid var(--accent);background:var(--surface)"></i>' + t('En cours') + '</span><span><i class="sw" style="border:1.5px solid var(--line-strong);background:var(--surface)"></i>' + t('À faire') + '</span></div>' +
@@ -1918,6 +1978,10 @@ select { height: 44px; border-radius: 12px; border: 1.5px solid var(--line-stron
     let head = '<header class="top"><button class="iconbtn" data-a="quit" aria-label="' + t('Quitter la séance (elle sera reprise plus tard)') + '">' + ICON.close + '</button>' +
       '<div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="' + s.items.length + '" aria-valuenow="' + s.index + '"><i style="width:' + pct + '%"></i></div>' +
       '<span class="count">' + (s.index + 1) + ' / ' + s.items.length + '</span></header>';
+    if (s.mode === 'voc-defi') {
+      head = '<header class="spread"><button class="iconbtn" data-a="quit" aria-label="' + t('Quitter la séance (elle sera reprise plus tard)') + '">' + ICON.close + '</button>' +
+        '<div class="stack" style="gap:0;text-align:right"><strong id="serie">' + esc(plural(s.bons, 'mot à la suite', 'mots à la suite')) + '</strong><span class="small muted">' + esc(s.recordAvant ? t('Record : {n}', { n: s.recordAvant }) : t('Pas encore de record')) + '</span></div></header>';
+    }
     let body = '';
     if (item.k === 'carte') body = vCarte(item, r.ui);
     else if (item.k === 'vocab') body = vVocab(item, r.ui);
@@ -1986,7 +2050,7 @@ select { height: 44px; border-radius: 12px; border: 1.5px solid var(--line-stron
   function vVocab(item, ui) {
     const e = S.elements[item.id];
     const fb = ui.phase === 'feedback';
-    return '<div class="stack" style="gap:8px"><span class="tag">' + esc(t('Vocabulaire · {u}', { u: unitLabel(e.lecon, e.partie) })) + '</span><h2 class="prompt">' + t('Écris ce mot en Na\'vi') + '</h2></div>' +
+    return '<div class="stack" style="gap:8px"><span class="tag">' + esc(estVoc(S.run.s.mode) ? modeLabel(S.run.s) : t('Vocabulaire · {u}', { u: unitLabel(e.lecon, e.partie) })) + '</span><h2 class="prompt">' + t('Écris ce mot en Na\'vi') + '</h2></div>' +
       '<div class="stage"><span class="big fr">' + esc(tx(e, 'fr')) + '</span><span class="gloss">' + esc(catLabel(e)) + '</span></div>' +
       answerField(ui) + (fb ? vFeedback(null, e) : '<button class="btn" id="validate" data-a="validate"' + (ui.text.trim() ? '' : ' disabled') + '>' + t('Valider') + '</button>');
   }
@@ -2082,7 +2146,7 @@ select { height: 44px; border-radius: 12px; border: 1.5px solid var(--line-stron
       html += '<div class="card"><label for="report-text"><b>' + t('Qu\'est-ce qui te semble faux ?') + '</b></label><textarea id="report-text" placeholder="' + t('Par exemple : la réponse attendue me semble incorrecte.') + '"></textarea>' + avisTicket() + '<div class="row"><button class="btn-ghost" data-a="report-send">' + t('Envoyer') + '</button><button class="btn-link" data-a="report-cancel">' + t('Annuler') + '</button></div></div>';
     }
     html += '<div class="spread"><span></span>' + (ui.report === 'sent' ? '<span class="small muted">' + t('Signalé') + '</span>' : ui.report === 'open' ? '' : '<button class="btn-link" data-a="report">' + t('Signaler une erreur de contenu') + '</button>') + '</div>';
-    html += '<button class="btn" data-a="next">' + t(S.run.s.index + 1 >= S.run.s.items.length ? 'Voir le résultat' : 'Continuer') + ' ' + ICON.arrow + '</button>';
+    html += '<button class="btn" data-a="next">' + t(S.run.s.index + 1 >= S.run.s.items.length || defiPerdu(S.run.s) ? 'Voir le résultat' : 'Continuer') + ' ' + ICON.arrow + '</button>';
     return html;
   }
 
@@ -2090,6 +2154,7 @@ select { height: 44px; border-radius: 12px; border: 1.5px solid var(--line-stron
   function vResultats() {
     const s = S.run && S.run.s;
     if (!s) return vAccueil();
+    if (s.mode === 'voc-defi') return vFinDefi(s);
     const total = s.mode === 'apprendre' ? Math.max(1, s.reponses.length) : s.items.length;
     const pct = Math.round((s.bons / total) * 100);
     const vusMiss = new Set();
@@ -2125,15 +2190,47 @@ select { height: 44px; border-radius: 12px; border: 1.5px solid var(--line-stron
     }
     const list = misses.length ? '<section class="card"><h2>' + t('À revoir') + '</h2>' + misses.map((it) => {
       if (it.k === 'exo') { const x = S.exercices[it.id]; return x ? '<div class="ex"><span class="small muted">' + esc(tx(x, 'consigne')) + (x.enonce && x.type !== 'formes' ? ' ' + esc(tx(x, 'enonce')) : '') + '</span><span>' + NV(displayAnswer(x)) + '</span></div>' : ''; }
-      const e = S.elements[it.id]; return '<div class="ex"><span class="small muted">' + esc(tx(e, 'fr')) + '</span><span>' + NV(e.navi) + '</span></div>';
+      const e = S.elements[it.id]; if (!e) return ''; return '<div class="ex"><span class="small muted">' + esc(tx(e, 'fr')) + '</span><span>' + NV(e.navi) + '</span></div>';
     }).join('') + '</section>' : '<p class="muted">' + t('Aucune erreur. Les éléments reviendront plus tard, à intervalle croissant.') + '</p>';
     const tomorrow = addDays(today(), 1);
     const dueTomorrow = Object.values(S.revisions).filter((r) => r.echeance <= tomorrow).length;
     return '<header class="stack" style="gap:4px"><span class="eyebrow">' + esc(modeLabel(s)) + '</span><h1>' + t('Séance terminée') + '</h1></header>' +
       '<section class="card" style="gap:12px"><div class="spread"><span class="score">' + s.bons + ' / ' + total + '</span><span class="muted">' + pc(pct) + '</span></div><div class="bar"><i style="width:' + pct + '%"></i></div>' +
       '<span class="small muted">' + plural(dueTomorrow, 'élément revient', 'éléments reviennent') + t(' d\'ici demain.') + '</span></section>' + verdict + list +
-      (activeMotifs().length ? '<button class="btn-ghost" data-a="carnet-all">' + t('Retravailler mes erreurs actives') + '</button>' : '') +
+      (estVoc(s.mode) ? '<button class="btn-ghost" data-a="go" data-v="vocabulaire">' + t('Réviser le vocabulaire') + '</button>' : activeMotifs().length ? '<button class="btn-ghost" data-a="carnet-all">' + t('Retravailler mes erreurs actives') + '</button>' : '') +
       '<button class="btn" data-a="home">' + t('Retour à l\'accueil') + '</button>';
+  }
+
+  // Réviser le vocabulaire (D-082)
+  function vVocabulaire() {
+    const mots = motsAppris(); const n = mots.length; const dus = mots.filter(aRevoir).length;
+    if (!n) return top(t('Réviser le vocabulaire')) + '<p class="muted">' + t('Aucun mot appris pour l\'instant. Les mots arrivent ici après « Apprendre ».') + '</p>';
+    const min = (k) => Math.max(1, Math.round(k * rythme() / 60));
+    const carte = (id, titre, info, texte, boutons) => '<section class="card" id="' + id + '" style="gap:12px"><div class="spread"><h2>' + t(titre) + '</h2><span class="small muted">' + esc(info) + '</span></div><p class="muted">' + esc(texte) + '</p>' + boutons + '</section>';
+    const bouton = (a, lab, plein) => '<button class="' + (plein ? 'btn' : 'btn-ghost') + '" data-a="' + a + '">' + t(lab) + (plein ? ' ' + ICON.arrow : '') + '</button>';
+    const casual = Math.min(N_CASUAL, n); const tot = totalEnCours();
+    // Une réponse déjà donnée avant la pause compte dans l'avancée.
+    const faits = tot ? tot.reponses.length : 0; const nTot = tot ? tot.items.length : n;
+    return top(t('Réviser le vocabulaire')) +
+      '<div class="stack" style="gap:4px"><span><strong>' + esc(plural(n, 'mot appris', 'mots appris')) + '</strong>' + esc(dus ? t(', dont {n} à revoir.', { n: dus }) : t(', aucun à revoir aujourd\'hui.')) + '</span>' +
+      '<span class="small muted">' + t('Un mot réussi compte pour tes révisions ; un mot raté revient demain.') + '</span></div>' +
+      carte('voc-casual', 'Casual', t('environ {m} min', { m: min(casual) }), plural(casual, 'mot au hasard, d\'abord ceux à revoir.', 'mots au hasard, d\'abord ceux à revoir.'), bouton('start-casual', 'Commencer', true)) +
+      carte('voc-defi', 'Défi', S.voc.record ? t('record : {n}', { n: plural(S.voc.record, 'mot', 'mots') }) : t('pas encore de record'), t('Tous les mots au hasard, chacun une seule fois. La première erreur arrête la partie.'), bouton('start-defi', 'Relever le défi')) +
+      carte('voc-total', 'Total', tot ? t('encore {m} min environ', { m: min(Math.max(1, nTot - faits)) }) : t('environ {m} min', { m: min(n) }), t('Tous les mots, en une ou plusieurs fois.'),
+        tot ? '<div class="stack" style="gap:6px"><div class="progress" style="flex-grow:0" role="progressbar" aria-valuemin="0" aria-valuemax="' + nTot + '" aria-valuenow="' + faits + '"><i style="width:' + Math.round(100 * faits / nTot) + '%"></i></div><span class="small muted">' + esc(t(faits > 1 ? '{i} mots sur {n}' : '{i} mot sur {n}', { i: faits, n: nTot })) + '</span></div>' +
+          bouton('resume-total', 'Reprendre') + '<button class="btn-link" data-a="start-total">' + t('Recommencer du début') + '</button>' : bouton('start-total', 'Commencer'));
+  }
+  // Fin d'un défi : la série, le record et le mot qui l'a arrêté.
+  function vFinDefi(s) {
+    const avant = s.recordAvant || 0; const rate = s.reponses.find((r) => !r.ok); const e = rate && s.items[rate.i] && S.elements[s.items[rate.i].id];
+    const bat = s.bons > avant;
+    return '<header class="stack" style="gap:4px"><span class="eyebrow">' + esc(modeLabel(s)) + '</span><h1>' + t('Défi terminé') + '</h1></header>' +
+      '<section class="card" style="gap:12px"><div class="spread"><span class="score">' + s.bons + '</span>' + (bat ? '<span class="tag" style="align-self:center">' + t('Nouveau record') + '</span>' : '') + '</div>' +
+      '<span>' + t((LANG === 'en' ? s.bons !== 1 : s.bons > 1) ? 'mots justes à la suite.' : 'mot juste à la suite.') + (avant ? ' ' + t(bat ? 'Ton record était de {n}.' : 'Ton record reste de {n}.', { n: avant }) : '') + '</span></section>' +
+      (e ? '<section class="card"><h2>' + t('Le mot qui t\'a arrêté') + '</h2><div class="stack" style="gap:4px"><span class="small muted">' + esc(tx(e, 'fr')) + '</span><span style="font-size:22px">' + NVa(e) + ' ' + ecoute(e.navi) + '</span>' +
+        '<span class="small muted">' + t('Tu as écrit {w}.', { w: NV(rate.r || '') }) + '</span><span class="small muted">' + t('Il revient demain dans tes révisions.') + '</span></div></section>'
+        : '<div class="fb ok" role="status">' + ICON.okc + '<div class="stack"><strong>' + t('Tous les mots, sans une erreur') + '</strong><span>' + t('Tu as écrit tous les mots que tu as appris.') + '</span></div></div>') +
+      '<button class="btn" data-a="start-defi">' + t('Recommencer') + '</button><button class="btn-ghost" data-a="home">' + t('Retour à l\'accueil') + '</button>';
   }
 
   // Entraînement libre
@@ -2301,7 +2398,7 @@ select { height: 44px; border-radius: 12px; border: 1.5px solid var(--line-stron
     const PROGRES = ['valideeLe', 'validees', 'apprises', 'entrainees', 'dernierBilan'];
     const snap = await S.db.collection('seances').get().catch(() => null);
     const seances = snap ? snap.docs.map((d) => d.id) : S.seances.map((x) => x.id);
-    const aEffacer = [].concat(Object.keys(S.revisions).map((id) => 'revisions/' + id), Object.keys(S.erreurs).map((id) => 'erreurs/' + id), seances.map((id) => 'seances/' + id));
+    const aEffacer = [].concat(Object.keys(S.revisions).map((id) => 'revisions/' + id), Object.keys(S.erreurs).map((id) => 'erreurs/' + id), seances.map((id) => 'seances/' + id), Object.keys(S.voc).length ? ['parametres/vocabulaire'] : []);
     const lecons = Object.keys(S.lecons).filter((lid) => S.lecons[lid].statut === 'validee' || PROGRES.some((f) => S.lecons[lid][f] !== undefined));
     S.repartir = { enCours: true, i: 0, n: lecons.length + aEffacer.length }; render();
     let echecs = 0;
@@ -2328,7 +2425,7 @@ select { height: 44px; border-radius: 12px; border: 1.5px solid var(--line-stron
   }
 
   // ------------------------------------------------------------------ navigation
-  const VIEWS = ['accueil', 'libre', 'bilan', 'fiches', 'carnet', 'lexique', 'reglages'];
+  const VIEWS = ['accueil', 'vocabulaire', 'libre', 'bilan', 'fiches', 'carnet', 'lexique', 'reglages'];
   function go(v) {
     if (v === 'accueil') { S.daily = null; if (location.hash) history.replaceState(null, '', location.pathname + location.search); S.view = 'accueil'; render(true); return; }
     S.view = v;
@@ -2358,14 +2455,21 @@ select { height: 44px; border-radius: 12px; border: 1.5px solid var(--line-stron
     reload: () => loadAll(),
     'start-daily': () => { const d = S.daily || buildDaily(); startRun('jour', d.items); },
     'start-revision': () => startRun('reviser', buildRevision()),
-    resume: () => {
-      const u = unfinished(); if (!u) return;
-      // Question déjà répondue avant la pause : on passe directement à la suivante.
-      if (u.reponses.some((r) => r.i === u.index)) { u.index += 1; if (u.index < u.items.length) saveSeance(u); }
-      if (u.index >= u.items.length) { S.run = { s: u, ui: freshUi(null) }; finish(); return; }
-      openRun(u);
+    'start-casual': () => startRun('voc-casual', buildVoc('voc-casual')),
+    'start-defi': () => startRun('voc-defi', buildVoc('voc-defi'), { recordAvant: S.voc.record || 0 }),
+    'start-total': () => {
+      const old = totalEnCours(); if (old) { old.fin = new Date().toISOString(); old.abandon = true; saveSeance(old); }
+      const items = buildVoc('voc-total'); const id = newId(); if (items.length) saveVoc({ total: id });
+      startRun('voc-total', items, { id });
     },
-    quit: () => { const s = S.run && S.run.s; if (s) saveSeance(s); S.run = null; toast(t('Séance mise en pause. Tu la reprendras depuis l\'accueil.')); go('accueil'); },
+    'resume-total': () => {
+      const u = totalEnCours(); if (!u) return render();
+      // Un mot retiré du cours depuis ne revient pas.
+      u.items = u.items.filter((it, i) => i <= u.index && u.reponses.some((r) => r.i === i) ? true : !!S.elements[it.id]);
+      reprendre(u);
+    },
+    resume: () => { const u = unfinished(); if (u) reprendre(u); },
+    quit: () => { const s = S.run && S.run.s; if (s) saveSeance(s); S.run = null; if (s && s.mode === 'voc-total') { toast(t('Total mis en pause. Tu le reprendras depuis cette page.')); go('vocabulaire'); return; } toast(t('Séance mise en pause. Tu la reprendras depuis l\'accueil.')); go('accueil'); },
     skip: () => next(),
     pick: (el) => { const r = S.run; if (r.ui.phase !== 'question') return; r.ui.pick = Number(el.dataset.v); const x = S.exercices[currentItem().id]; answer(evaluate(currentItem(), r.ui), x.options[r.ui.pick].t); render(); },
     validate: () => {

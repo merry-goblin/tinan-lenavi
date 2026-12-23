@@ -17,7 +17,8 @@ Tinan follows a course of 17 chapters in 72 short lessons of 8 words at most, fr
 
 - **Learn.** Before practising, go through a lesson in sets of four words: discover each word, recognise it, pick it out, then type it. Then each rule, with its examples and one exercise. The words then join your daily reviews.
 - **Daily session.** Flashcards, multiple choice, typed answers, forms to build and labels to place, with spaced review so words come back just before you forget them. **Free review**, at any time, brings back what you have not seen for the longest.
-- **It tracks your mistakes.** A wrong answer is never just "wrong". Tinan tells you what was expected and why, then files the mistake under one of 70 error patterns: lenition forgotten, infix in the wrong place, missing case ending… The pattern stays in your **error log** until you get it right three times in a row.
+- **Vocabulary review.** Type the words you have learned: 12 words in a few minutes, every word in one go or several, or a challenge that ends at the first mistake, with your record.
+- **It tracks your mistakes.** A wrong answer is never just "wrong". Tinan tells you what was expected and why, then files the mistake under one of 71 error patterns: lenition forgotten, infix in the wrong place, missing case ending… The pattern stays in your **error log** until you get it right three times in a row.
 - **Free practice.** Pick chapters or lessons, an exercise type or a grammar topic (cases, infixes, lenition, numbers in base 8…).
 - **Sheets and lexicon.** Every rule and word you have studied, with tables and examples.
 - **Chapter tests** to pass each chapter, whenever you like, covering every word and rule of the chapter (mostly written), and **export** of your sheets and progress as Markdown.
